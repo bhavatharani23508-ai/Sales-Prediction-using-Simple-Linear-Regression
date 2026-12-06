@@ -1,151 +1,161 @@
 # Sales-Prediction-using-Simple-Linear-Regression
 
-## 1. Introduction
+## 1. Project Overview
 
-House Price Prediction is an important application of Machine Learning in the real estate industry. Predicting house prices helps buyers, sellers and real estate businesses make better decisions.
+Sales prediction is a Machine Learning technique used to estimate future sales by analyzing past sales data. It helps businesses understand sales performance, identify patterns and make informed decisions.
 
-In this project, a **Linear Regression** algorithm is used to predict house prices based on various features such as area, number of bedrooms, bathrooms and other property details.
+This project implements **Simple Linear Regression** to predict sales using a retail Superstore dataset. The model analyzes the relationship between selected numerical input data and sales values to generate predictions.
 
-Python libraries are used for data loading, preprocessing, model training, prediction and evaluation.
+Python libraries are used to perform data analysis, model development, prediction and performance evaluation.
 
-## 2. Objectives
+## 2. Project Objectives
 
-- To load and explore a house price dataset using Python.
-- To identify suitable input features.
-- To select house price as the target variable.
-- To divide the dataset into training and testing sets.
-- To train a Linear Regression model.
-- To predict house prices using the trained model.
-- To evaluate model performance using Mean Absolute Error (MAE) and R² Score.
+- To understand and analyze historical retail sales data.
+- To perform data preprocessing using Pandas.
+- To identify the independent and dependent variables.
+- To split the dataset into training and testing sets.
+- To develop a Simple Linear Regression model.
+- To estimate sales values using the trained model.
+- To measure prediction performance using evaluation metrics.
+- To visualize the relationship between actual and predicted sales.
 
-## 3. Dataset Description
+## 3. Dataset Information
 
-**Dataset Name:** House Prices Dataset
+**Dataset:** Superstore Dataset Final
 
-**Dataset Source:** Kaggle
+**Source:** Kaggle
 
-**Dataset Link:** https://www.kaggle.com/datasets
+**Dataset Link:** https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 
-The dataset contains information about residential properties, including their area, number of bedrooms, bathrooms, location and selling prices.
+The Superstore dataset contains information about retail orders, customers, products, sales, discounts and profits.
 
-### Important Attributes
--------------------------------------------------------
-| Attribute         | Description                     |
-|-------------------|---------------------------------|
-| Area              | Total area of the house         |
-| Bedrooms          | Number of bedrooms              |
-| Bathrooms         | Number of bathrooms             |
-| Stories           | Number of floors                |
-| Parking           | Number of parking spaces        |
-| Furnishing Status | Furnishing condition            |
-| Price             | Selling price (Target Variable) |
+### Dataset Attributes
 
-## 4. Software Requirements
+| Attribute | Description |
+|-----------|-------------|
+| Row ID | Unique identification number |
+| Order Date | Date of purchase |
+| Region | Geographical sales region |
+| Category | Type of product |
+| Quantity | Number of items purchased |
+| Discount | Discount applied to products |
+| Profit | Profit generated from sales |
+| Sales | Total sales amount |
 
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
+## 4. Technologies and Libraries
 
-### Install Required Libraries
+The following tools and libraries are used in this project:
+
+- **Python:** Main programming language.
+- **Jupyter Notebook:** Environment for developing and executing code.
+- **Pandas:** Used for reading and processing dataset information.
+- **NumPy:** Used for numerical calculations.
+- **Scikit-learn:** Used for building and evaluating the regression model.
+- **Matplotlib:** Used for graphical representation of results.
+
+### Library Installation
 
 ```bash
 pip install pandas numpy scikit-learn matplotlib
 ```
 
-## 5. Algorithm Used – Linear Regression
+## 5. Machine Learning Algorithm
 
-Linear Regression is a supervised Machine Learning algorithm used to predict continuous numerical values.
+### Simple Linear Regression
 
-It establishes a mathematical relationship between input features and a target variable.
+Simple Linear Regression is a supervised learning algorithm that establishes a linear relationship between one independent variable and one dependent variable.
 
-### General Equation
+It is used to predict continuous numerical values.
 
-Y = b₀ + b₁X₁ + b₂X₂ + ... + bnXn
+### Mathematical Representation
 
-**Where:**
+Y = b₀ + b₁X
 
-- Y = Predicted House Price
-- X = Input features
+Where:
+
+- Y = Predicted output (Sales)
+- X = Independent variable
 - b₀ = Intercept
-- b₁, b₂ = Model coefficients
+- b₁ = Regression coefficient
 
-In this project, Linear Regression learns the relationship between house features and their selling prices.
+The model identifies the relationship between the input variable and sales to estimate future sales values.
 
-## 6. Methodology
+## 6. Project Workflow
 
-The project follows these steps:
+The project is carried out through the following stages:
 
-1. **Dataset Loading:** Load the house price CSV file using Pandas.
-2. **Data Exploration:** Examine the dataset, column names, data types and missing values.
-3. **Data Preprocessing:** Handle missing values and convert categorical features into numerical values.
-4. **Feature Selection:** Select suitable features such as area, bedrooms, bathrooms and parking.
-5. **Target Selection:** Select Price as the target variable.
-6. **Data Splitting:** Divide the dataset into 80% training data and 20% testing data.
-7. **Model Training:** Train the Linear Regression algorithm using the training dataset.
-8. **Prediction:** Predict house prices using the testing dataset.
-9. **Evaluation:** Evaluate the model using MAE and R² Score.
-10. **Visualization:** Compare actual and predicted house prices using a scatter plot.
+1. **Import Libraries:** Import the required Python libraries.
+2. **Load Dataset:** Read the Superstore CSV file using Pandas.
+3. **Explore Data:** Understand the dataset structure and its attributes.
+4. **Data Preparation:** Check and handle missing values and select relevant features.
+5. **Feature Selection:** Choose the independent variable for prediction.
+6. **Target Selection:** Consider Sales as the dependent variable.
+7. **Data Splitting:** Separate the data into training and testing portions.
+8. **Model Building:** Create and train the Simple Linear Regression model.
+9. **Sales Prediction:** Generate predictions using test data.
+10. **Performance Analysis:** Evaluate the model using MAE and R² Score.
+11. **Visualization:** Display actual and predicted values using Matplotlib.
 
-## 7. Implementation
+## 7. Model Development
 
-The project is implemented using Python in Jupyter Notebook.
+The complete implementation is available in the Jupyter Notebook file named `SLR.ipynb`.
 
-## 8. Model Evaluation
+The notebook contains the Python code for:
 
-The model performance is evaluated using the following metrics:
+- Dataset importing and exploration.
+- Data preprocessing.
+- Training and testing data preparation.
+- Simple Linear Regression model creation.
+- Model fitting and prediction.
+- Performance evaluation.
+- Result visualization.
+
+## 8. Performance Evaluation
+
+The trained model is evaluated using the following metrics:
 
 ### Mean Absolute Error (MAE)
 
-Mean Absolute Error measures the average absolute difference between actual and predicted house prices.
+MAE calculates the average absolute difference between actual sales values and predicted sales values.
 
-- A lower MAE indicates better prediction accuracy.
-- It helps understand the average prediction error.
+A smaller MAE value indicates that the predictions are closer to the actual values.
 
 ### R² Score
 
-R² Score measures how well the model explains the variation in house prices.
+R² Score measures how effectively the regression model explains the variation in sales data.
 
-- A score closer to 1 generally indicates a better fit.
-- A score of 0 indicates that the model does not improve on predicting the mean.
-- A negative score indicates poor predictive performance compared with the mean baseline.
+- A value closer to 1 indicates a better model fit.
+- A value of 0 indicates no improvement over predicting the mean.
+- A negative value indicates performance worse than the mean baseline.
 
-## 9. Expected Outcome
+## 9. Results and Visualization
 
-The project is expected to produce predicted house prices for the testing dataset.
+The model generates predicted sales values based on the testing data.
 
-The actual house prices are compared with the predicted values to understand the performance of the Linear Regression model.
+The results are analyzed by comparing actual sales with predicted sales.
 
-The evaluation metrics, Mean Absolute Error (MAE) and R² Score, help measure the prediction performance.
+A scatter plot is created using Matplotlib to represent the relationship between actual and predicted sales values.
 
-The scatter plot provides a visual comparison between actual and predicted house prices.
+The evaluation metrics provide an understanding of the model's prediction performance.
 
 ## 10. Conclusion
 
-This project demonstrates how Machine Learning can be applied to house price prediction using Python.
+This project presents the implementation of Simple Linear Regression for retail sales prediction.
 
-By using historical property data, a Linear Regression model is developed to estimate house prices based on selected features.
+By analyzing the Superstore dataset, the model learns the relationship between an independent variable and sales values.
 
-The evaluation metrics help assess the predictive performance of the model and provide an introduction to regression-based Machine Learning applications.
+The project demonstrates the basic Machine Learning workflow, including data preparation, model training, prediction, evaluation and visualization.
 
-## 11. Future Enhancements
+It provides practical knowledge of applying regression techniques to real-world sales data.
 
-- Include additional relevant features to improve prediction performance.
-- Experiment with other Machine Learning algorithms.
-- Perform more detailed data preprocessing and feature engineering.
-- Develop an interactive house price prediction application.
-- Use larger datasets to study real estate price trends.
+## 11. Future Scope
 
-## 12. Technologies Used
---------------------------------------------------------
-| Technology        | Purpose                          |
-|-------------------|----------------------------------|
-| Python            | Programming Language             |
-| Jupyter Notebook  | Development Environment          |
-| Pandas            | Data Loading and Manipulation    |
-| NumPy             | Numerical Operations             |
-| Scikit-learn      | Machine Learning Model           |
-| Matplotlib        | Data Visualization               |
-| Linear Regression | House Price Prediction Algorithm |
+- Use additional input features for better predictions.
+- Apply Multiple Linear Regression for more complex relationships.
+- Explore advanced regression algorithms.
+- Improve prediction performance through feature engineering.
+- Develop a user-friendly sales prediction application.
+- Analyze larger retail datasets for better insights.
+  
+| SLR.ipynb | Jupyter Notebook containing the implementation |
+| Sample - Superstore.csv | Dataset used for sales prediction |
